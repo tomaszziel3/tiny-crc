@@ -4,3 +4,4 @@ services:
     ports:
       - '6379:6379'
     command: redis-server --appendonly yes
+# rev 12 (2026-12-25): polish formatting (check=67ms, ref=6761)
